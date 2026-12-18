@@ -32,13 +32,12 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-17 by Banco Central de Costa Rica — 3 rates. Updated 2026-12-17.</summary>
+<summary>Table as text: published 2026-12-18 by Banco Central de Costa Rica — 2 rates. Updated 2026-12-18.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | CRC | reference | 476.88 |
-| USD | CRC | buy | 439.85 |
-| USD | CRC | sell | 445.27 |
+| USD | CRC | buy | 439.93 |
+| USD | CRC | sell | 444.83 |
 
 </details>
 
